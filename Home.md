@@ -1,6 +1,6 @@
 # GraphBuilder Wiki Home
 
-Welcome to the GraphBuilder wiki! The current build is version 0.1.7 (in other words, still very much incomplete). Most of the work so far has been put on the UI, but I am now taking a break from that to write algorithms and improve the structure of the code.
+Welcome to the GraphBuilder wiki! The current build is version 0.1.6 (in other words, still very much incomplete). Most of the work so far has been put on the UI, but I am now taking a break from that to write algorithms and improve the structure of the code.
 
 The main purpose of GraphBuilder is to act as an educational tool, for both teaching/demonstration and learning.
 
